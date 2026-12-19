@@ -1,5 +1,7 @@
 # 星际萝卜公司 · 首轮效果图生成记录
 
+后续人物编辑提示词：[第二版：围巾加厚与小兔轮廓](PROMPT-REVISION-02.md) · [第三版：依据围巾照片细化](PROMPT-REVISION-03.md)
+
 状态：风格探索，未确认，未接入游戏。
 
 使用方式：内置 image_gen（imagegen skill），三张独立生成图。
